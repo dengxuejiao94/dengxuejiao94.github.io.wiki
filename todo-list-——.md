@@ -18,6 +18,7 @@ member1开发新功能1-1，开发前，先从仓库拉取最新主分支代码
 
 在本地开发完成后（此时提测但并未通过测试），提交并push到remote/feature1-1
 > git push <仓库地址> remote/dev1 //将本地分支dev1推送到远程
+
 > git branch --set-upstream-to=<仓库地址>/remote/dev1 //将当前本地分支关联到远程分支/remote/dev1
 
 
